@@ -1,4 +1,4 @@
-# FaceLab — Big Eyes Transformation (Digital Image Processing)
+# FaceLab - Big Eyes Transformation (Digital Image Processing)
 
 A classical Digital Image Processing (DIP) module and interactive preview bench for localized, artifact-free **Big Eyes** portrait transformations, built with **Python 3.11**, **OpenCV**, **NumPy**, and **Streamlit** as part of the **CS 4007 Digital Image Processing** *FaceLab – Funny Face Transformation Studio* project (Person 2 contribution).
 
